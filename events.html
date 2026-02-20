@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0WJGHDRBZ1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-0WJGHDRBZ1');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - INNOYA 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo-section">
+                <img src="assets/logo.png" alt="INNOYA Logo" class="header-logo">
+                <span class="logo-text">INNOYA'26</span>
+                <span class="event-name-mobile">INNOYA'26</span>
+            </a>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="events.html" class="nav-link active">Events</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf1N4cGj9R46MsYrrMHRpMQcrwukuhMiL3Jr22sF_ou4nRBZQ/viewform"
+                    target="_blank" class="nav-link">Registration</a>
+                <div class="mobile-nav-logo">
+                    <img src="assets/logo.png" alt="INNOYA Logo" class="mobile-nav-logo-img">
+                    <span class="mobile-nav-logo-text">INNOYA '26</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Events Hero -->
+    <section class="events-hero">
+        <div class="container">
+            <h1 class="page-title glowing-text">Our Events</h1>
+            <p class="page-subtitle">Compete, Innovate, and Excel in INNOYA 2026</p>
+        </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="events-grid-section">
+        <div class="container">
+            <div class="events-grid">
+                <!-- Event 1: Paper Presentation -->
+                <div class="event-card">
+                    <div class="event-icon">📄</div>
+                    <h3 class="event-name">Paper Presentation</h3>
+                    <p class="event-description">
+                        Present your research and innovative ideas on contemporary management topics.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('paper')">View Rules</button>
+                    <div id="paper-rules" class="event-rules" style="display: none;">
+                        <h4>Rules & Regulations</h4>
+                        <ul>
+                            <li>Institution Limit: A maximum of two teams are allowed to participate from each
+                                institution.</li>
+                            <li>Team Size: Each team may consist of one or two participants only.</li>
+                            <li>Duration: Each team will be given 5 minutes to present their paper.</li>
+                            <li>Submission: Participants must submit the soft copy of their presentation (PPT) to
+                                rimgandhigram@gmail.com on or before (Date).</li>
+                            <li>Requirement: The title of the presentation must be clearly mentioned.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Event 2: Logo & Slogan -->
+                <div class="event-card">
+                    <div class="event-icon">🎨</div>
+                    <h3 class="event-name">Logo & Slogan</h3>
+                    <p class="event-description">
+                        Design creative logos and catchy slogans for brands and campaigns.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('logo')">View Rules</button>
+                    <div id="logo-rules" class="event-rules" style="display: none;">
+                        <h4>Terms and Conditions</h4>
+                        <ul>
+                            <li>The participant is allowed to submit one logo and one slogan only.</li>
+                            <li>The theme will be given on the spot.</li>
+                            <li>Only team participation is allowed, with exactly two members per team.</li>
+                            <li>Logos must be submitted in JPEG / PDF format.</li>
+                            <li>Slogans should be short, catchy, and relevant to the given theme.</li>
+                            <li>Entries must be submitted before the deadline mentioned by the organizers.</li>
+                            <li>The logo and slogan must strictly follow the given theme.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Event 3: Best CEO -->
+                <div class="event-card">
+                    <div class="event-icon">👔</div>
+                    <h3 class="event-name">Best CEO</h3>
+                    <p class="event-description">
+                        Showcase your leadership and decision-making skills in a corporate simulation.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('ceo')">View Rules</button>
+                    <div id="ceo-rules" class="event-rules" style="display: none;">
+                        <h4>Rules & Regulations</h4>
+                        <ul>
+                            <li>This is an individual event.</li>
+                            <li>Mobile phones are strictly prohibited inside the event hall.</li>
+                            <li>Participants must maintain professional behavior throughout the event.</li>
+                            <li>Judges' and coordinators' decisions are final and binding.</li>
+                            <li>Any form of malpractice, indiscipline, or misbehavior will result in immediate
+                                disqualification.</li>
+                            <li>Participants must adhere strictly to the time limits specified for each round.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Event 4: Ad-Zap -->
+                <div class="event-card">
+                    <div class="event-icon">📺</div>
+                    <h3 class="event-name">Ad-Zap</h3>
+                    <p class="event-description">
+                        Create and present innovative advertising campaigns that captivate audiences.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('adzap')">View Rules</button>
+                    <div id="adzap-rules" class="event-rules" style="display: none;">
+                        <h4>Rules & Regulations</h4>
+                        <ul>
+                            <li>Institution Limit: Only one team per institution is permitted.</li>
+                            <li>Team Size: Each team must consist of 4 to 6 participants.</li>
+                            <li>Structure: The event will be conducted in two rounds.</li>
+                            <li>Performance Time: Each team will be given 3–5 minutes for their performance.</li>
+                            <li><strong>Round I:</strong> Teams shall perform an ad-act on a topic of their choice. Top
+                                teams qualify for Round II.</li>
+                            <li><strong>Round II:</strong> Qualified teams shall perform an ad-act on a topic provided
+                                by the organizing committee.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Event 5: IPL Auction -->
+                <div class="event-card">
+                    <div class="event-icon">🏏</div>
+                    <h3 class="event-name">IPL Auction</h3>
+                    <p class="event-description">
+                        Experience the thrill of team building and strategic bidding in a mock IPL auction.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('ipl')">View Rules</button>
+                    <div id="ipl-rules" class="event-rules" style="display: none;">
+                        <h4>Rules & Regulations</h4>
+                        <ul>
+                            <li>Mobile phone strictly prohibited.</li>
+                            <li>Total amount of 100 crores.</li>
+                            <li>Bidding ethics (No cheating).</li>
+                            <li>Auctioneer's final say and strategic fit.</li>
+                            <li>Teams must focus on Value-for-money, role clarity and Long term squad building, adhering
+                                to the auctioneer's authority.</li>
+                            <li>Avoid Unsportsmanlike conduct to avoid disqualification.</li>
+                            <li>Two rounds of total.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Event 6: Corporate Walk -->
+                <div class="event-card">
+                    <div class="event-icon">🚶</div>
+                    <h3 class="event-name">Corporate Walk</h3>
+                    <p class="event-description">
+                        Demonstrate professional etiquette, personality, and corporate presence.
+                    </p>
+                    <button class="event-btn" onclick="showEventRules('walk')">View Rules</button>
+                    <div id="walk-rules" class="event-rules" style="display: none;">
+                        <h4>Rules & Regulations</h4>
+                        <ul>
+                            <li><strong>Maintain Professionalism:</strong> Participants must display a professional
+                                attitude, posture, and appropriate body language throughout the walk.</li>
+                            <li><strong>Formal Corporate Dress Code:</strong> Strictly formal corporate attire is
+                                mandatory.</li>
+                            <li><strong>Role Representation:</strong> Participants should clearly represent a corporate
+                                role through appearance and presentation.</li>
+                            <li><strong>Use of Professional Tools:</strong> Participants may carry professional tools
+                                such as a laptop, file, diary, ID Card, tablet, or portfolio relevant to their role.
+                            </li>
+                            <li><strong>Use of Background Music:</strong> Only soft and professional background music is
+                                allowed. Music must align with corporate theme.</li>
+                            <li><strong>Stage Decorum:</strong> Stage discipline must be maintained at all times. Any
+                                inappropriate behavior will result in disqualification.</li>
+                            <li><strong>Team Size & Performance:</strong> Minimum 4 to maximum 8 members per team. Solo
+                                performances are not permitted.</li>
+                            <li><strong>Time Limit:</strong> 3 to 5 minutes given to participate. Participants must
+                                adhere to the allotted time.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Rules Modal -->
+    <div id="event-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-content glassmorphism">
+                <button class="modal-close" onclick="closeEventModal()">&times;</button>
+                <div id="modal-body">
+                    <div class="modal-header">
+                        <div id="modal-event-icon" class="event-icon"></div>
+                        <h2 id="modal-event-name" class="section-title"></h2>
+                    </div>
+                    <div class="modal-info">
+                        <p id="modal-event-description" class="event-description"></p>
+                        <div id="modal-event-rules" class="event-rules-detailed"></div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" onclick="closeEventModal()">CLOSE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Brochure Section -->
+    <section class="brochure-section">
+        <div class="container">
+            <h2 class="section-title glowing-text" style="text-align:center; margin-bottom: 2rem;">Event Brochure</h2>
+            <div class="brochure-images">
+                <div class="brochure-card">
+                    <img src="assets/brochure.jpg" alt="INNOYA 2026 Brochure" class="brochure-img"
+                        onclick="openLightbox(this.src, this.alt)">
+                    <div class="brochure-zoom-hint">🔍 Click to view</div>
+                </div>
+                <div class="brochure-card">
+                    <img src="assets/IMG-20260219-WA0020.jpg" alt="INNOYA 2026 Brochure" class="brochure-img"
+                        onclick="openLightbox(this.src, this.alt)">
+                    <div class="brochure-zoom-hint">🔍 Click to view</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Participate?</h2>
+                <p class="cta-text">Register now and be part of INNOYA 2026!</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf1N4cGj9R46MsYrrMHRpMQcrwukuhMiL3Jr22sF_ou4nRBZQ/viewform"
+                    target="_blank" class="btn btn-primary btn-large">
+                    <span class="btn-text">REGISTER NOW</span>
+                    <span class="btn-icon">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Location Section (Now First for Mobile) -->
+            <div class="footer-right">
+                <h4 class="footer-heading">📍 Location</h4>
+                <div class="location-info">
+                    <!-- Location Info Centered -->
+                    <p class="location-text">
+                        <strong>Gandhigram Rural Institute</strong><br>
+                        (Deemed to be University)<br>
+                        Gandhigram - 624 302<br>
+                        Dindigul District, Tamil Nadu, India
+                    </p>
+                    <a href="https://maps.app.goo.gl/gWFF4wNhgwm1Szcx8" target="_blank" class="location-link">
+                        🗺️ View on Map →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Event Info Section -->
+            <div class="footer-left">
+                <h3 class="footer-title">INNOYA 2026</h3>
+                <p class="footer-description">
+                    A premier management event showcasing innovation, leadership, and excellence.
+                    Organized by the Department of Rural Industries & Management, MBA Program.
+                </p>
+
+                <!-- Quick Links -->
+                <div class="footer-quick-links">
+                    <h4 class="footer-links-heading">Quick Links</h4>
+                    <div class="footer-links-buttons">
+                        <a href="index.html" class="footer-link-btn">
+                            <span>🏠</span> Home
+                        </a>
+                        <a href="events.html" class="footer-link-btn">
+                            <span>🎯</span> Events
+                        </a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf1N4cGj9R46MsYrrMHRpMQcrwukuhMiL3Jr22sF_ou4nRBZQ/viewform"
+                            target="_blank" class="footer-link-btn">
+                            <span>📝</span> Register
+                        </a>
+                        <button class="footer-link-btn footer-menu-btn" onclick="toggleFooterMenu()">
+                            <span>⋮</span> More
+                        </button>
+                    </div>
+                </div>
+
+                <div class="footer-contact-section">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div class="contact-details">
+                            <p class="contact-label">Email Us</p>
+                            <a href="mailto:innoyamba@gmail.com" class="contact-link">innoyamba@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div class="contact-details">
+                            <p class="contact-label">Contact</p>
+                            <a href="tel:+919486963743" class="contact-link">Dr.Well Haorei - 9486963743</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📅</span>
+                        <div class="contact-details">
+                            <p class="contact-label">Event Date</p>
+                            <p class="contact-value">13-03-2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Menu Dropdown -->
+        <div id="footer-menu" class="footer-menu-dropdown">
+            <div class="footer-menu-content">
+                <button class="footer-menu-close" onclick="toggleFooterMenu()">×</button>
+                <h4>More Options</h4>
+                <a href="https://www.ruraluniv.ac.in/home.php" target="_blank" class="footer-menu-item">
+                    🏛️ Visit GRI Website
+                </a>
+                <a href="mailto:innoyamba@gmail.com" class="footer-menu-item">
+                    📧 Contact Us
+                </a>
+                <a href="https://maps.app.goo.gl/gWFF4wNhgwm1Szcx8" target="_blank" class="footer-menu-item">
+                    🗺️ Get Directions
+                </a>
+            </div>
+        </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 INNOYA. All rights reserved.</p>
+            <p class="creator-info">
+                The website is created by
+                <a href="https://www.linkedin.com/in/hari-anand-v/" target="_blank" class="creator-link">
+                    Hari Anand v
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="brochure-lightbox" class="lightbox-overlay" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="" class="lightbox-image">
+        </div>
+    </div>
+
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function openLightbox(src, alt) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-img').alt = alt;
+            document.getElementById('brochure-lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            document.getElementById('brochure-lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    </script>
+</body>
+
+</html>
